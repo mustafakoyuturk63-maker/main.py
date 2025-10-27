@@ -20,9 +20,12 @@ async def heh(ctx, count_heh = 5):
 
 
 @bot.command()
-async def hello(ctx):
-    await ctx.send('hi')
+async def MERHABABOT(ctx):
+    await ctx.send('MERHABA')
 
-
+@bot.command()
+async def naberkanka(ctx):
+    await ctx.send('iyi ')
 
 bot.run("")
+
